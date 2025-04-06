@@ -1,0 +1,3 @@
+```yamlld
+@type: rdfs:Class
+```
