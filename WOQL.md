@@ -2,7 +2,7 @@ WOQL (Web Object Query Language) — is a powerful and sophisticated query langu
 
 ## See also
 
-- Datalog
+- [[Datalog]]
 
 
 ## References
