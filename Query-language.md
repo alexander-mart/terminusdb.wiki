@@ -5,4 +5,4 @@
 - [[WOQL]]
 - [[Datalog]]
 - [[GraphQL]]
-- [[GQL]]]
+- [[GQL]]
