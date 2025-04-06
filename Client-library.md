@@ -3,3 +3,6 @@
 ```
 
 - [[elm‐terminusdb]]
+- [[terminusdb-client-js]]
+- [[terminusdb-client-python]]
+
