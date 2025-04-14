@@ -1,5 +1,5 @@
 ```yamlld
-@type: rdfs:Class
+'@type': 'rdfs:Class'
 ```
 
 - [[elm‐terminusdb]]
